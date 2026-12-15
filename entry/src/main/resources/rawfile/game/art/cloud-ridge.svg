@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="far" x2="0" y2="1"><stop stop-color="#4da49f" stop-opacity=".6"/><stop offset=".66" stop-color="#0a4a5d" stop-opacity=".51"/><stop offset="1" stop-color="#092a3a"/></linearGradient>
+    <linearGradient id="near" x2="0" y2="1"><stop stop-color="#0e3746"/><stop offset=".9" stop-color="#031625"/></linearGradient>
+    <linearGradient id="rim"><stop stop-color="#f5cb8d"/><stop offset=".23" stop-color="#cba973" stop-opacity=".17"/><stop offset=".52" stop-color="#ffdb91" stop-opacity=".75"/><stop offset=".68" stop-color="#88e3d2" stop-opacity=".19"/><stop offset="1" stop-color="#fcd296"/></linearGradient>
+    <path id="ridge" d="m0 51 32 31 16-10 7 1 45-35 33 47 17 5 15 8 49-25 47 29 27-4 45-24 7-9 5 5 6-2 9 11 19 7 17 18 19-6 17 2 14-9 9-2 38-35 17 30 23 7 20 15 22 2 32 17 41-42 6-1 20-15 29-9 14-21 5 11 8-6 16 28 25 1 8 17 38 14 46-29 9-15 38 19 18 24 37-23 27-3 17-15 26-7 26 17 24 5 26-8 40-37 53 41 19 2 14-10 22-4 13-13 41-23 45 11V200H0Z"/>
+    <path id="mist" d="M-80 139C72 79 109 170 262 111S470 151 590 112 720 81 851 111 977 116 1089 97 1155 74 1287 122"/>
+    <g id="cloud" fill="none" stroke="#f7cd86" stroke-width="1.25">
+      <path d="M0 27h31c-5-5-1-16 12-14C54-5 85 0 90 13c9-4 17 1 17 7h34M131 28H78c-14 0-12-12-4-12 5 0 4 6 1 6M55 20h-9c-6 0-6 7 1 7h9M77 34H14"/>
+    </g>
+  </defs>
+  <use href="#ridge" fill="url(#far)" stroke="url(#rim)" stroke-width=".86"/>
+  <g fill="none" stroke="url(#rim)" stroke-width=".95"><use href="#mist"/><use href="#mist" y="5"/><use href="#mist" y="11"/><use href="#mist" y="18"/></g>
+  <use href="#ridge" transform="translate(1197 35) scale(-1.04 .91)" fill="url(#near)" stroke="url(#rim)"/>
+  <g transform="translate(1205 48) scale(-1 1)" fill="none" stroke="url(#rim)" stroke-width=".91"><use href="#mist"/><use href="#mist" y="7"/><use href="#mist" y="15"/><use href="#mist" y="30"/></g>
+  <g opacity=".7"><use href="#cloud" x="-50" y="47"/><use href="#cloud" x="569" y="56"/><use href="#cloud" x="1111" y="42"/></g>
+</svg>

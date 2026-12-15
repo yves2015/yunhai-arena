@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFDD8"/>
+      <stop offset=".35" stop-color="#FFD27D"/>
+      <stop offset=".72" stop-color="#C8752C"/>
+      <stop offset="1" stop-color="#FFEDAD"/>
+    </linearGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F8FFF4"/>
+      <stop offset=".4" stop-color="#5DFFF1"/>
+      <stop offset="1" stop-color="#00A0B8"/>
+    </linearGradient>
+  </defs>
+  <path fill="#071C38" stroke="#071C38" stroke-width="11" stroke-linejoin="round" d="M216 78 L264 187 Q337 168 376 128 Q363 194 303 222 L334 214 Q311 258 270 270 L292 270 Q264 310 234 321 L216 357 198 321 Q168 310 140 270 L162 270 Q121 258 98 214 L129 222 Q69 194 56 128 Q95 168 168 187 Z"/>
+  <path fill="url(#gold)" d="M216 72 L265 186 250 194 216 132 182 194 167 186 Z M56 128 Q99 171 183 189 L202 252 Q174 223 119 200 Q156 229 177 252 Q83 222 56 128 Z M376 128 Q333 171 249 189 L230 252 Q258 223 313 200 Q276 229 255 252 Q349 222 376 128 Z M101 220 Q160 260 190 267 L200 286 Q134 277 101 220 Z M331 220 Q272 260 242 267 L232 286 Q298 277 331 220 Z M145 276 Q188 302 205 299 L216 273 227 299 Q244 302 287 276 Q267 306 233 319 L216 360 199 319 Q165 306 145 276 Z"/>
+  <path fill="#FFF2B5" d="M216 72 L216 132 182 194 167 186 Z M56 128 Q99 171 183 189 L187 204 Q115 187 56 128 Z M376 128 Q333 171 249 189 L245 204 Q317 187 376 128 Z M216 273 L227 299 216 360 Z"/>
+  <path fill="url(#jade)" stroke="#FFEEAB" stroke-width="4" d="M216 157 L242 210 216 273 190 210 Z"/>
+  <path fill="#08799D" d="M216 212 L239 211 216 265 Z"/>
+  <path fill="#DFFFF8" d="M216 165 L216 212 193 211 Z"/>
+  <path fill="#FFFCEC" d="M216 179 L220 205 233 211 220 215 216 239 212 215 199 211 212 205 Z"/>
+</svg>

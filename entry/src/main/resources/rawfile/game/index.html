@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#061827">
+<meta http-equiv="Content-Security-Policy" content="frame-src 'none'; object-src 'none'; base-uri 'none'">
+<title>云海争鸣 · 云海会战</title>
+<link rel="stylesheet" href="game.css">
+<link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="voyage.css">
+<link rel="stylesheet" href="party.css">
+</head>
+<body>
+<main id="stage">
+  <section id="lobby" aria-label="备战">
+    <div id="panorama"></div><div class="shade"></div><div id="dust"></div>
+    <div id="hall">
+    <header>
+      <h1><svg viewBox="0 0 74 60" aria-hidden="true" fill="currentColor"><path d="M37 0 24 28 1 12 11 30 27 38 37 16 47 38 63 30 73 12 50 28Z"/><path d="M37 24 30 43 11 34 19 45 31 50 37 59 43 50 55 45 63 34 44 43Z"/><path d="M37 33 34 44 37 49 40 44Z" fill="#143445"/></svg>云海争鸣</h1>
+      <div class="top-actions">
+        <button id="wifi" data-action="wifi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M2 8Q12 0 22 8M5.3 12Q12 6.5 18.7 12M8.6 16Q12 13 15.4 16"/><circle cx="12" cy="19" r="1" fill="currentColor"/></svg>好友联机</button>
+        <button class="round" data-action="history" data-icon="trophy" aria-label="战绩" title="战绩"></button>
+        <button class="round" data-action="help" data-icon="book" aria-label="玩法说明" title="玩法说明"></button>
+        <button class="round" data-action="audio" data-icon="sound" aria-label="音效" title="音效"></button>
+      </div>
+    </header>
+    <div id="profile">
+      <div class="epithet"><span id="title"></span><b></b></div>
+      <div class="hero-name"><h2 id="name"></h2><span id="role"></span></div>
+      <div id="abilities"></div>
+      <div class="skin-row"><button id="skin" data-action="skin" aria-label="切换皮肤"><span data-icon="costume"></span><span id="skinName"></span><span data-icon="swap"></span></button>
+        <div class="skin-gems" aria-hidden="true"><i></i><i></i></div></div>
+    </div>
+    <div class="lineup"><div class="strip"><span>英雄图鉴</span><i></i></div><nav id="roster" aria-label="英雄"></nav></div>
+    <div class="match">
+      <button id="journey" data-action="journey"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 2 24 15 38 20 24 24 20 38 16 24 2 20 16 15Z" fill="currentColor" fill-opacity=".22"/><path d="M20 11 22 18 29 20 22 22 20 29 18 22 11 20 18 18Z" fill="currentColor"/><path d="M11 11A13 13 0 0 1 29 11M11 29A13 13 0 0 0 29 29M31 6H37M34 3V9"/></svg><b>逐星远征</b><span id="journeyBadge">启程</span></button>
+      <button data-action="opponent" id="opponent" hidden></button>
+      <div class="modes">
+        <button data-mode="1" aria-label="1V1 单路对决"><span data-icon="duel"></span>1V1</button>
+        <button data-mode="5" aria-label="5V5 三路争锋"><span data-icon="team"></span>5V5</button>
+      </div>
+      <button class="gold" data-action="start" id="start"><b>选择英雄</b><span data-icon="next"></span></button>
+    </div>
+    </div>
+    <section id="draft" hidden aria-label="选择英雄">
+      <div class="draft-slate">
+        <div class="draft-head">
+          <button class="round" data-action="back" data-icon="back" aria-label="返回大厅"></button>
+          <h3>选择英雄</h3><span id="draftMode"></span>
+        </div>
+        <nav id="roleTabs" aria-label="职业筛选"></nav>
+        <div id="candidates" aria-label="可选英雄"></div>
+        <div class="draft-foot">
+          <div><div class="strip"><span>技能</span><i></i></div><div id="draftAbilities"></div></div>
+          <div><div class="strip"><span>推荐出装</span><i></i></div><div id="draftGear"></div></div>
+        </div>
+      </div>
+      <button id="draftSkin" data-action="skin" aria-label="切换出战皮肤"><span data-icon="costume"></span><b></b><span data-icon="swap"></span></button>
+      <div id="paths" hidden aria-label="选择远征流派"></div>
+      <div class="draft-bio">
+        <div class="hero-name"><h2 id="draftName"></h2><span class="seal" id="draftRole"></span></div>
+        <div id="specialty"></div>
+      </div>
+      <div class="draft-ready">
+        <button id="draftRival" data-action="opponent"></button>
+        <button class="gold" data-action="confirm" id="confirm"><b>确认出战</b><span data-icon="next"></span></button>
+      </div>
+    </section>
+  </section>
+  <section id="party" hidden aria-label="好友联机"></section>
+  <section id="travel" hidden aria-label="逐星远征">
+    <div class="route-land"></div>
+    <div class="route-title"><button data-icon="back" data-action="hall" class="round" aria-label="返回大厅"></button><h2>逐星远征</h2></div>
+    <button id="honors" data-action="honors"></button>
+    <div id="waypoints"></div>
+    <div class="route-foot"><div id="chapter"></div><div id="routeActions"></div></div>
+  </section>
+  <section id="arena" hidden aria-label="对战">
+    <canvas id="world"></canvas>
+    <div id="radar"><canvas id="mini" aria-label="战场小地图"></canvas></div>
+    <button id="coins" data-action="shop" aria-label="装备商店"><span data-icon="coin"></span><b id="balance"></b><i data-icon="plus"></i></button>
+    <div id="quick"></div>
+    <button id="score" data-action="score" aria-label="对战面板">
+      <strong id="blue"></strong><span><b id="timer"></b><small>VS</small></span><strong id="red"></strong>
+    </button>
+    <div id="rightTop">
+      <button id="kda" data-action="score" aria-label="查看战绩"></button>
+      <button data-action="audio" class="round" data-icon="sound" aria-label="音效"></button>
+      <button class="round" id="pause" data-icon="pause" data-action="pause" aria-label="暂停"></button>
+    </div>
+    <div id="banner" hidden></div>
+    <div id="state" hidden></div>
+    <div id="joystick" aria-label="移动摇杆"><i></i><b></b><span>拖动移动</span></div>
+    <div id="vitals"><img alt=""><span></span><div><i></i><em></em></div></div>
+    <div id="kit">
+      <button class="pad" id="recall" aria-label="回城"><span data-icon="recall"></span><i></i><small>回城</small><kbd>B</kbd></button>
+      <button class="pad" id="heal" aria-label="治疗"><span data-icon="heal"></span><i></i><small>治疗</small><kbd>F</kbd></button>
+    </div>
+    <button class="pad" id="strike" aria-label="普攻"><span data-icon="attack"></span><kbd>空格</kbd></button>
+    <div id="powers"></div>
+    <div id="cancel" hidden>松开取消</div>
+    <div id="blood"></div>
+  </section>
+  <section id="overlay" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" hidden>
+    <article id="dialog"></article>
+  </section>
+  <div id="toast" hidden role="status"></div>
+</main>
+<div id="rotate"><div>↻</div>请横屏体验「云海争鸣」</div>
+<script src="engine.js"></script>
+<script src="shop.js"></script>
+<script src="scene.js"></script>
+<script src="audio.js"></script>
+<script src="voyage.js"></script>
+<script src="lan.js"></script>
+<script src="party.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
