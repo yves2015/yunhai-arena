@@ -1,0 +1,94 @@
+/* The three landmarks in the painting are also the route navigation. */
+#travel,.route-land,.route-land:after,#waypoints{position:absolute;inset:0}
+#travel{background:#09263a;color:var(--pale);isolation:isolate}
+.route-land{background-size:100% 100%;z-index:-1;animation:map-reveal .66s ease-out}
+@keyframes map-reveal{from{opacity:0}to{opacity:1}}
+.route-land:after{content:"";background:linear-gradient(180deg,#02132680,transparent 19%,transparent 54%,#061a3282 72%,#061831ec 85%,#041728),radial-gradient(ellipse at left top,#01213a69,transparent 40%)}
+.route-title,#honors,.route-foot,.chapter-heading,.station,.marks,#paths>div,.conditions,.medals,.tally,.stage-report,.offer-list{display:flex;align-items:center}
+.route-title{position:absolute;left:var(--edge);top:4.8rem;gap:2.5rem;z-index:1}
+.route-title h2{font-size:7.3rem;color:#fff4d6;letter-spacing:.7rem;text-shadow:0 .38rem 1rem #082342}
+.route-title .round{width:max(33px,8rem);height:max(33px,8rem)}
+.celestial{width:3.7rem;height:3.7rem;flex:none}
+#honors{position:absolute;right:var(--edge);top:4.65rem;padding:0 2rem;height:max(34px,8.5rem);gap:1.35rem;background:linear-gradient(100deg,#062037df,#12314cee);color:var(--gold);border:1px solid #fee093a1;font:3rem var(--display);box-shadow:0 .6rem 1.85rem #00182749;border-radius:5rem;z-index:1}
+#honors b{font:600 2.9rem system-ui}
+#honors span{color:var(--pale);border-left:1px solid #ffe6b373;padding-left:1.9rem;margin-left:.3rem}
+#honors svg:last-child{width:2.6rem;height:2.6rem}
+#honors .celestial,.lit .celestial,.station.current>i svg{fill:#ffde93;filter:drop-shadow(0 0 .8rem #ffc0447d)}
+.station{position:absolute;gap:1.6rem;height:11rem;padding:0 4rem 0 1.35rem;min-width:30rem;background:linear-gradient(92deg,#041c32f5,#082a46eb);color:#edf6f9;border:1px solid #9abcc9;border-radius:6rem 1rem 5rem 6rem;box-shadow:0 .75rem 1.4rem #04152e80,inset 0 0 0 .45rem #0d2638;translate:-50% -50%;text-shadow:0 .25rem .4rem #021a31}
+.station:before{content:"";position:absolute;left:50%;top:-1.05rem;width:1.9rem;height:1.9rem;background:#0d293a;border-top:1px solid #9abcc9;border-left:1px solid #9abcc9;transform:translateX(-50%) rotate(45deg)}
+.station[data-chapter="1"]{left:18.5%;top:66.5%}
+.station[data-chapter="2"]{left:49%;top:52%}
+.station[data-chapter="3"]{left:82%;top:40%}
+.station>i{display:grid;place-items:center;border-radius:50%;width:7.45rem;height:7.45rem;box-shadow:inset 0 0 0 1px #c7dded69;color:#d3e8ef}
+.station>i svg{width:4.6rem;height:4.6rem}
+.station.current{color:#ffe6ac;border-color:#ffdf97;background:linear-gradient(120deg,#103d49,#0c2637 78%);box-shadow:0 0 0 .35rem #a27333,0 0 1.5rem .3rem #ffda7fa8,inset 0 0 1.7rem #ffdc702b}
+.station.current:before{border-color:#ffdf97}
+.station.current>i{color:var(--gold);background:radial-gradient(#f6bc5047,transparent);box-shadow:inset 0 0 0 1px #f8d989}
+.station.current>i:after{content:"";position:absolute;width:7.7rem;height:7.7rem;border-radius:50%;border:.24rem solid #ffdc80;animation:star-call 2.5s ease-out infinite}
+@keyframes star-call{0%{opacity:0;transform:scale(.94)}20%{opacity:1}90%,100%{opacity:0;transform:scale(1.6)}}
+.station b{font:3.75rem/1.18 var(--display);letter-spacing:.3rem}
+.marks{justify-content:center;gap:.88rem;color:#9fb6c6}
+.marks i{display:flex}
+.marks svg{width:2.8rem;height:2.8rem}
+.marks .lit,.conditions .lit{color:var(--gold)}
+.route-foot{position:absolute;bottom:4.75rem;inset-inline:var(--edge);justify-content:space-between}
+#chapter{flex:1;min-width:0;padding-left:1.9rem;line-height:1.2;border-left:.41rem solid #efce8f}
+.chapter-heading{gap:2rem;margin-bottom:1.4rem}
+.chapter-heading b{font:4.35rem/1.3 var(--display);letter-spacing:.32rem;color:#ffde97}
+.chapter-heading small{font:700 3.2rem Georgia,serif;color:#aae7f3}
+.chapter-heading img{width:6.2rem;height:6.2rem;border-radius:50%;border:1px solid var(--gold);margin-left:1.4rem}
+.chapter-heading span{font:2.98rem var(--display);color:#ffebbb}
+#chapter p,.chapter-rule{font-size:max(11px,2.9rem);color:#f9fbff;line-height:1.6;text-shadow:0 .15rem .48rem #001226}
+.chapter-rule{color:#bbd3e5;font-size:max(10px,2.56rem)}
+#routeActions{width:24vw;display:grid;justify-items:center;margin-right:1.2rem}
+#embark{height:11.2rem}
+#embark svg{width:4rem;height:4rem;display:block}
+.reset-run{height:max(32px,7.4rem);padding-inline:3rem;margin:1.2rem 0 -1.4rem;color:#d6edf5;font-size:2.85rem;text-decoration:underline;text-underline-offset:.6rem}
+#paths{position:absolute;left:53.4vw;right:var(--edge);bottom:27.7rem;text-shadow:0 .3rem .65rem #011324;color:white;padding:2rem 3rem 2.2rem;background:linear-gradient(100deg,#021625e6,#0a2c44c9 76%,#0423374d);border-block:1px solid #edc57772}
+#paths>div{gap:1.7rem}
+#paths b{font:3rem var(--display);letter-spacing:.38rem;color:var(--gold);margin-right:1rem}
+#paths button{font:3.1rem var(--display);width:min(12vw,24rem);letter-spacing:.35rem;height:max(30px,7.5rem);border:1px solid #b2cdde7d;border-radius:.58rem;background:#0a21339c}
+#paths [aria-pressed=true]{border-color:var(--rim);color:#fff0bf;background:linear-gradient(0deg,#905729bc,#4c3b2ad4);box-shadow:inset 0 -.35rem var(--gold)}
+#paths p{font-size:max(10.5px,2.69rem);line-height:1.54;margin-top:1.05rem;min-height:3.08em;text-wrap:pretty}
+#draft.expedition .draft-bio h2{font-size:min(11.7rem,6.75vw)}
+.chapter-hint,.honor p,.pause-goal{color:#dfeef7;font-size:2.95rem;line-height:1.65;text-align:center}
+.conditions{margin:2.4rem 0;justify-content:space-evenly;background:#05192d9c;padding-block:2rem}
+.conditions>div{display:grid;justify-items:center;gap:1.3rem;font-size:2.74rem}
+.conditions .celestial{width:6rem;height:6rem}
+#dialog.honor,#dialog.reward{width:min(143rem,92%)}
+.medals,.offer-list{justify-content:space-between;gap:1.7rem;margin:3.3rem 0}
+.medals button,.offer-list button{flex:1;display:grid;justify-items:center;gap:1.4rem;padding:3.9rem 0;background:linear-gradient(0deg,#0c243c,#1f4457);border-block:.22rem solid #6588a7}
+.medals i,.offer-list i{color:var(--medal,var(--gold));border:1px solid currentColor;width:10.6rem;height:10.6rem;display:grid;place-items:center;border-radius:50%;box-shadow:0 0 2.5rem color-mix(in srgb,currentColor 40%,transparent),inset 0 0 2rem #001b2d}
+.medals svg,.offer-list svg{width:6.4rem;height:6.4rem}
+.medals button:disabled{filter:grayscale(.8);opacity:.76}
+.medals b,.offer-list b{font:3.5rem/1.44 var(--display);color:var(--pale)}
+.medals span,.offer-list span{font-size:2.55rem;line-height:1.5}
+.medals button[aria-pressed=true],.offer-list button[aria-pressed=true]{border-color:var(--gold);background:linear-gradient(#50362888,#9a672f80);box-shadow:inset 0 0 0 .2rem var(--gold)}
+.offer-list button{height:41rem;display:flex;flex-direction:column;align-items:center;padding:4rem 2.2rem;border-radius:1.2rem;gap:1.9rem;background:radial-gradient(ellipse at top,#29536a,#031d30);border:1px solid #708d96}
+.offer-list button:nth-child(2){--medal:#8cfbd8}
+.offer-list button:nth-child(3){--medal:#d4bbff}
+.offer-list b{font-size:4.15rem}
+.offer-list span{font-size:2.95rem;text-wrap:balance}
+#dialog.reward button:disabled{opacity:.48}
+#vitals.wear img{border-color:var(--medal);box-shadow:0 0 0 .32rem #092734,0 0 0 .56rem var(--medal),0 0 2rem .62rem var(--medal)}
+.pause-goal{margin:-1.2rem 0 1.7rem}
+.voyage-goal{background:#102238cd;padding:1.7rem 2.4rem;font-size:2.65rem;line-height:1.65;margin:0 0 2rem}
+.voyage-goal b,.stage-report b,.tally b{color:var(--gold)}
+.voyage-goal p{color:#cfe4f1}
+.tally{font-size:2.48rem;justify-content:space-evenly;flex-wrap:wrap;gap:.8rem;margin:-.8rem 0 1.6rem;color:#d5e5ee}
+.tally b{font-size:2.8rem;font-variant-numeric:tabular-nums;padding-left:.5rem}
+.stage-report{justify-content:center;gap:3.5rem;padding:1rem 0 1.9rem}
+.stage-report .marks svg{width:6rem;height:6rem}
+.stage-report b{font:3.6rem var(--display)}
+.stage-report p{font-size:2.58rem;color:#d3e2ed}
+#dialog.result:has(.stage-report) .summary{margin-bottom:1.8rem}
+@media(max-aspect-ratio: 17/10){
+ .chapter-heading{gap:1.35rem}
+ #chapter p{font-size:2.8rem}
+ .route-title h2{font-size:6.7rem}
+ .station{min-width:27rem;padding-right:2.6rem}
+ #draft.expedition .draft-head{gap:1.6rem}
+ #draft.expedition #draftMode{letter-spacing:0;padding-left:1rem}
+ .conditions>div{font-size:2.5rem}
+ .medals{gap:1rem}
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-300 -300 600 600">
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#ffe597"/><stop offset=".22" stop-color="#ffd88b" stop-opacity=".6"/><stop offset="1" stop-color="#ffb343" stop-opacity="0"/></radialGradient>
+    <g id="gem"><circle r="17" fill="url(#glow)"/><path d="M-8 0-2-2 0-13 2-2 8 0 2 2 0 13-2 2Z" fill="#fff1c4"/></g>
+    <g id="prism" stroke="#ffdb9a" fill="none"><path d="M0-287 7-258 0-225-7-258Z M-14-257 0-270 14-257 0-244Z"/><path d="M0-278 3-256 0-238-3-256Z" fill="#f4d498"/></g>
+  </defs>
+  <g fill="none" stroke="#ffd792">
+    <circle r="256" stroke-width="1.15"/>
+    <circle r="247" stroke-opacity=".6"/>
+    <circle r="236" stroke-dasharray="1.2 12.04" stroke-width="8" opacity=".56"/>
+    <circle r="237" stroke-dasharray="1.9 51.28" stroke-width="15"/>
+    <path d="M-264-56A270 270 0 0 1 229-143M270 0a270 270 0 0 1-102 211M-219 158a270 270 0 0 0 324 91" opacity=".85"/>
+    <g opacity=".4"><ellipse rx="293" ry="163" transform="rotate(-29)"/><ellipse rx="277" ry="184" transform="rotate(27)"/></g>
+    <path d="M118-219 158-156 135-115 189-54 217-91 242-80 258-118 M-57-211-86-161-156-175-179-142-135-125-86-161" opacity=".74" stroke-width="1.3"/>
+  </g>
+  <path d="M243-86a28 28 0 1 1-55-8c1 26 37 36 55 8ZM135-121l5 6-5 6-5-6ZM187-59l7 4-4 7-7-4ZM-158-181l9 4-4 9-9-4Z" fill="#ffe0a8"/>
+  <use href="#prism" transform="rotate(-86)"/><use href="#prism" transform="rotate(4)"/><use href="#prism" transform="rotate(94)"/><use href="#prism" transform="rotate(184)"/>
+  <use href="#gem" x="158" y="-156"/><use href="#gem" x="216" y="-91"/><use href="#gem" x="258" y="-118"/><use href="#gem" x="-86" y="-161"/>
+  <use href="#gem" x="-221" y="-129"/><use href="#gem" x="195" y="167"/>
+</svg>
