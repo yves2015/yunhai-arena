@@ -2,7 +2,7 @@
 
 横屏国风推塔游戏，支持鸿蒙手机、平板和电脑。选一位英雄，跟随兵线推塔，击破敌方云核。可以离线闯关，也可以和同一 Wi-Fi 下的朋友组队。
 
-[下载 v1.3.0](https://github.com/yves2015/yunhai-arena/releases/tag/v1.3.0)　·　[玩家手册](docs/guide.md)　·　[鸿蒙构建与测试](docs/development.md)
+[立即试玩](https://yves2015.github.io/yunhai-arena/)　·　[下载 v1.3.0](https://github.com/yves2015/yunhai-arena/releases/tag/v1.3.0)　·　[玩家手册](docs/guide.md)　·　[鸿蒙构建与测试](docs/development.md)
 
 ![云海争鸣的英雄大厅](docs/images/hall-1.3.jpg)
 
@@ -10,6 +10,7 @@
 
 | 想怎么玩 | 下载与启动 |
 | --- | --- |
+| 浏览器直接玩 | [打开网页版](https://yves2015.github.io/yunhai-arena/)，手机请横屏。网页支持单人对战与逐星远征，存档保存在当前浏览器 |
 | 电脑单人试玩 | [下载单文件 HTML](https://github.com/yves2015/yunhai-arena/releases/download/v1.3.0/yunhai-offline-v1.3.0.html)，用 Chrome 打开即可离线游玩 |
 | 电脑和好友联机 | [下载电脑联机包](https://github.com/yves2015/yunhai-arena/releases/download/v1.3.0/yunhai-lan-v1.3.0.zip)，解压后在 Mac 双击 `电脑联机.command`，或在解压目录执行 `node tools/lan-desktop.cjs`。需要 Node.js 18 或更高版本 |
 | 鸿蒙模拟器 | [下载未签名调试 HAP](https://github.com/yves2015/yunhai-arena/releases/download/v1.3.0/yunhai-simulator-v1.3.0-unsigned.hap)，使用兼容的鸿蒙模拟器安装 |
